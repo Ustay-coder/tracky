@@ -101,6 +101,11 @@ jobs:
             fi
           fi
 
+      # Demo fork only: the type checker needs the content types that the project's build generates.
+      - name: Generate content types
+        continue-on-error: true
+        run: npm run build
+
       - name: Measure coverage and type checks
         continue-on-error: true
         env:
