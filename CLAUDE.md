@@ -30,3 +30,9 @@ be reversed by the next person who meets the same trade-off.
 
 Amend, do not append: when behaviour changes, the text describing the old behaviour is corrected or
 deleted. Two pages describing the same feature differently are worse than one page missing.
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+Follow the rules in @.mergegrade/ai-rules.md when you write or change TypeScript or JavaScript in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
